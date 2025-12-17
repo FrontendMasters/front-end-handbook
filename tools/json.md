@@ -17,6 +17,7 @@
 ##### Generating Mock JSON Tools:
 
 * [JSON Generator](http://www.json-generator.com/)
+* [JSON Generator.app](https://jsongenerator.app)
 * [Mockaroo](https://www.mockaroo.com/)
 
 ##### Online JSON Mocking API Tools:
