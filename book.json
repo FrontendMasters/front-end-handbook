@@ -1,13 +1,20 @@
 {
+    "title": "Front-End Developer Handbook 2016",
     "structure": {
         "readme": "myIntro.md"
     },
-    "plugins": ["scripts"],
+    "plugins": [
+        "scripts",
+        "canonical-link"
+    ],
     "pluginsConfig": {
         "scripts": {
             "files": [
                 "./gtm-analytics.js"
             ]
+        },
+        "canonical-link": {
+            "baseURL": "https://master.dev/guides/front-end-handbook/2016"
         }
     }
 }

@@ -1,4 +1,4 @@
-# AVAILABLE NOW: [Front-End Developer Handbook 2017](https://frontendmasters.com/books/front-end-handbook/2017/)
+# AVAILABLE NOW: [Front-End Developer Handbook 2017](https://master.dev/guides/front-end-handbook/2017/)
 
 ***
 
@@ -37,7 +37,7 @@ Liken to constructing a house, one might consider HTML the framing and CSS to be
 * [atozcss.com](http://www.atozcss.com/) [watch]
 * [CSS Diner](http://flukeout.github.io/) [interact]
 * [CSS Selectors from CSS4 till CSS1](http://css4-selectors.com/selectors/) [read]
-* [CSS3 In-Depth](https://frontendmasters.com/courses/css3-in-depth/) [watch][$]
+* [CSS3 In-Depth](https://master.dev/courses/css3-in-depth/) [watch][$]
 * [What the Flexbox?! A Simple, Free 20 Video Course That Will Help You Master CSS Flexbox](http://flexbox.io/) [watch]
 
 ##### References/Docs:
@@ -70,7 +70,7 @@ Liken to constructing a house, one might consider HTML the framing and CSS to be
 * [Atomic Design](http://atomicdesign.bradfrost.com/) [read]
 * [OOCSS](http://oocss.org/) [read]
 * [SMACSS](https://smacss.com/) [read][$]
-* [SMACSS](https://frontendmasters.com/courses/smacss/) [watch][$]
+* [SMACSS](https://master.dev/courses/smacss/) [watch][$]
 
 ##### Authoring Conventions:
 

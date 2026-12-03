@@ -1,4 +1,4 @@
-# AVAILABLE NOW: [Front-End Developer Handbook 2017](https://frontendmasters.com/books/front-end-handbook/2017/)
+# AVAILABLE NOW: [Front-End Developer Handbook 2017](https://master.dev/guides/front-end-handbook/2017/)
 
 ***
 
@@ -15,7 +15,7 @@
 * [A Comprehensive Guide to Font Loading Strategies](https://www.zachleat.com/web/comprehensive-webfonts/) [read]
 * [Beautiful Web Type a Showcase of the Best Typefaces from the Google Web Fonts Directory](https://beautifulwebtype.com) [read]
 * [Quick Guide to Webfonts via @font-face](http://www.html5rocks.com/en/tutorials/webfonts/quick/) [read]
-* [Responsive Typography](https://frontendmasters.com/courses/responsive-typography/) [watch][$]
+* [Responsive Typography](https://master.dev/courses/responsive-typography/) [watch][$]
 * [Typography for the Web](http://www.pluralsight.com/courses/typography-for-web-1790) [watch][$]
 
 

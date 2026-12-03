@@ -1,4 +1,4 @@
-# AVAILABLE NOW: [Front-End Developer Handbook 2017](https://frontendmasters.com/books/front-end-handbook/2017/)
+# AVAILABLE NOW: [Front-End Developer Handbook 2017](https://master.dev/guides/front-end-handbook/2017/)
 
 ***
 
@@ -17,9 +17,9 @@
 * [Front End Web Development: Get Started](http://www.pluralsight.com/courses/front-end-web-development-get-started) [watch][$]
 * [Front-End Web Development Quick Start With HTML5, CSS, and JavaScript](http://www.pluralsight.com/courses/front-end-web-app-html5-javascript-css) [watch][$]
 * [Frontend Guidelines](https://github.com/bendc/frontend-guidelines) [read]
-* [Introduction to Web Development](https://frontendmasters.com/courses/web-development/) [watch][$]
+* [Introduction to Web Development](https://master.dev/courses/web-development/) [watch][$]
 * [Isobar Front-End Code Standards](http://isobar-idev.github.io/code-standards/) [read]
-* [Lean Front-End Engineering](https://frontendmasters.com/courses/lean-front-end-engineering/) [watch][$]
+* [Lean Front-End Engineering](https://master.dev/courses/lean-front-end-engineering/) [watch][$]
 * [Learn Front End Web Development](https://teamtreehouse.com/tracks/front-end-web-development) [watch][$]
 * [Planning a Front-End JS Application](https://www.youtube.com/watch?v=q4zEGkjTBFA) [watch]
 * [So, You Want to Be a Front-End Engineer](https://www.youtube.com/watch?v=Lsg84NtJbmI) [watch]

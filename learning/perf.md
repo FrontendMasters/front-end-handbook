@@ -1,4 +1,4 @@
-# AVAILABLE NOW: [Front-End Developer Handbook 2017](https://frontendmasters.com/books/front-end-handbook/2017/)
+# AVAILABLE NOW: [Front-End Developer Handbook 2017](https://master.dev/guides/front-end-handbook/2017/)
 
 ***
 
@@ -20,7 +20,7 @@
 * [Using WebPageTest](http://www.amazon.com/Using-WebPageTest-Rick-Viscomi/dp/1491902590/ref=sr_1_1) [read][$]
 * [Web Performance Daybook Volume 2](http://www.amazon.com/Web-Performance-Daybook-Stoyan-Stefanov/dp/1449332919/ref=sr_1_4) [read][$]
 * [Web Performance: The Definitive Guide](http://shop.oreilly.com/product/0636920032427.do) [read]
-* [Website Performance](https://frontendmasters.com/courses/website-performance/) [watch][$]
+* [Website Performance](https://master.dev/courses/website-performance/) [watch][$]
 * [Website Performance Optimization](https://www.udacity.com/course/website-performance-optimization--ud884) [watch]
 
 

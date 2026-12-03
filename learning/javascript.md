@@ -1,4 +1,4 @@
-# AVAILABLE NOW: [Front-End Developer Handbook 2017](https://frontendmasters.com/books/front-end-handbook/2017/)
+# AVAILABLE NOW: [Front-End Developer Handbook 2017](https://master.dev/guides/front-end-handbook/2017/)
 
 ***
 
@@ -20,7 +20,7 @@
 * [JavaScript Enlightenment](http://www.javascriptenlightenment.com/) [read]
 * [JavaScript Modules](http://jsmodules.io/cjs.html) [read]
 * [JavaScript Patterns](http://www.amazon.com/gp/product/0596806752/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0596806752&linkCode=as2&tag=fronenddevejo-20&linkId=K56OPQZNQNMPF6QI) [read][$]
-* [JS.Next: ES6](https://frontendmasters.com/courses/jsnext-es6/) [watch][$]
+* [JS.Next: ES6](https://master.dev/courses/jsnext-es6/) [watch][$]
 * [The Principles of Object-Oriented JavaScript](http://www.amazon.com/gp/product/1593275404/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=1593275404&linkCode=as2&tag=fronenddevejo-20&linkId=NQTZVDOIMJRGMAQM) [read][$]
 * [Professional JavaScript for Web Developers](http://www.amazon.com/gp/product/1118026691/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=1118026691&linkCode=as2&tag=fronenddevejo-20&linkId=3ECZAIHNX6Z4FTME) [read][$]
 * [Setting up ES6](https://leanpub.com/setting-up-es6)
@@ -30,7 +30,7 @@
 
 ##### Mastering:
 
-* [Advanced JavaScript](https://frontendmasters.com/courses/advanced-javascript/) [watch][$]
+* [Advanced JavaScript](https://master.dev/courses/advanced-javascript/) [watch][$]
 * [ECMA-262 by Dmitry Soshnikov](http://dmitrysoshnikov.com/) [read]
 * [Eloquent JavaScript](http://eloquentjavascript.net/) [read]
 * [Gentle explanation of 'this' keyword in JavaScript](http://rainsoft.io/gentle-explanation-of-this-in-javascript/) [read]
@@ -39,7 +39,7 @@
 * [JavaScript Allongé](https://leanpub.com/javascriptallongesix) [read][$]
 * [JavaScript with Promises](http://www.amazon.com/JavaScript-Promises-Daniel-Parker/dp/1449373216/ref=pd_sim_sbs_14_5) [read][$]
 * [JavaScript Regular Expression Enlightenment](http://codylindley.com/techpro/2013_05_14__javascript-regular-expression-/) [read]
-* [The Good Parts of JavaScript and the Web](https://frontendmasters.com/courses/good-parts-javascript-web/) [watch][$]
+* [The Good Parts of JavaScript and the Web](https://master.dev/courses/good-parts-javascript-web/) [watch][$]
 * [Test-Driven JavaScript Development](http://www.amazon.com/dp/0321683919/) [read][$]
 * [Using Regular Expressions](http://www.lynda.com/Regular-Expressions-tutorials/Using-Regular-Expressions/85870-2.html) [watch][$]
 * [You Don't Know JS: Async & Performance](https://github.com/getify/You-Dont-Know-JS/blob/master/async%20&%20performance/README.md#you-dont-know-js-async--performance) [read]
