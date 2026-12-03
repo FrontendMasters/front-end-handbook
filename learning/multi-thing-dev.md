@@ -1,4 +1,4 @@
-# AVAILABLE NOW: [Front-End Developer Handbook 2017](https://frontendmasters.com/books/front-end-handbook/2017/)
+# AVAILABLE NOW: [Front-End Developer Handbook 2017](https://master.dev/guides/front-end-handbook/2017/)
 
 ***
 
@@ -22,10 +22,10 @@ A site or application can run on a wide range of computers, laptops, tablets and
 * [Designing Multi-Device Experiences: An Ecosystem Approach to User Experiences across Devices](http://www.amazon.com/Designing-Multi-Device-Experiences-Ecosystem-Approach/dp/1449340385/ref=pd_sim_14_8) [read][$]
 * [Designing with Progressive Enhancement](https://www.filamentgroup.com/dwpe/) [read][$]
 * [Mobile Web Development](https://www.udacity.com/course/mobile-web-development--cs256) [watch]
-* [Responsive HTML Email Design](https://frontendmasters.com/courses/responsive-email/) [watch][$]
+* [Responsive HTML Email Design](https://master.dev/courses/responsive-email/) [watch][$]
 * [Responsive Images](https://www.udacity.com/course/responsive-images--ud882) [watch]
 * [Responsive Typography](https://www.pluralsight.com/courses/responsive-typography) [watch][$]
-* [Responsive Web Design](https://frontendmasters.com/courses/responsive-web-design/) [watch][$]
+* [Responsive Web Design](https://master.dev/courses/responsive-web-design/) [watch][$]
 * [Responsive Web Design Fundamentals](https://www.udacity.com/courses/web-development) [watch]
 
 

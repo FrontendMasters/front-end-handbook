@@ -1,4 +1,4 @@
-# AVAILABLE NOW: [Front-End Developer Handbook 2017](https://frontendmasters.com/books/front-end-handbook/2017/)
+# AVAILABLE NOW: [Front-End Developer Handbook 2017](https://master.dev/guides/front-end-handbook/2017/)
 
 ***
 
@@ -21,7 +21,7 @@
 * [Nodeschool.io](http://nodeschool.io/) [code]
 * [Node.js Basics](http://teamtreehouse.com/library/nodejs-basics) [watch][$]
 * [Node.js in Practice](https://www.manning.com/books/node-js-in-practice#downloads) [read][$]
-* [Real-Time Web with Node.js](https://frontendmasters.com/courses/realtime-html5-nodejs/) [watch][$]
+* [Real-Time Web with Node.js](https://master.dev/courses/realtime-html5-nodejs/) [watch][$]
 
 
 

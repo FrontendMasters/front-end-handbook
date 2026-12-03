@@ -10,6 +10,7 @@
     "build": "honkit build"
   },
   "devDependencies": {
+    "gitbook-plugin-canonical-link": "^2.0.3",
     "gitbook-plugin-scripts": "^1.0.2",
     "honkit": "^5.0.0"
   }
